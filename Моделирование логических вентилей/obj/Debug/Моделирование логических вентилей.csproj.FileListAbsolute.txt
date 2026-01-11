@@ -1,0 +1,10 @@
+C:\Mac\Home\Documents\Visual Studio 2022\C#\Моделирование логических вентилей\Моделирование логических вентилей\bin\Debug\Моделирование логических вентилей.exe.config
+C:\Mac\Home\Documents\Visual Studio 2022\C#\Моделирование логических вентилей\Моделирование логических вентилей\bin\Debug\Моделирование логических вентилей.exe
+C:\Mac\Home\Documents\Visual Studio 2022\C#\Моделирование логических вентилей\Моделирование логических вентилей\bin\Debug\Моделирование логических вентилей.pdb
+C:\Mac\Home\Documents\Visual Studio 2022\C#\Моделирование логических вентилей\Моделирование логических вентилей\obj\Debug\Моделирование логических вентилей.csproj.AssemblyReference.cache
+C:\Mac\Home\Documents\Visual Studio 2022\C#\Моделирование логических вентилей\Моделирование логических вентилей\obj\Debug\Моделирование_логических_вентилей.Properties.Resources.resources
+C:\Mac\Home\Documents\Visual Studio 2022\C#\Моделирование логических вентилей\Моделирование логических вентилей\obj\Debug\Моделирование логических вентилей.csproj.GenerateResource.cache
+C:\Mac\Home\Documents\Visual Studio 2022\C#\Моделирование логических вентилей\Моделирование логических вентилей\obj\Debug\Моделирование логических вентилей.csproj.CoreCompileInputs.cache
+C:\Mac\Home\Documents\Visual Studio 2022\C#\Моделирование логических вентилей\Моделирование логических вентилей\obj\Debug\Моделирование логических вентилей.exe
+C:\Mac\Home\Documents\Visual Studio 2022\C#\Моделирование логических вентилей\Моделирование логических вентилей\obj\Debug\Моделирование логических вентилей.pdb
+C:\Mac\Home\Documents\Visual Studio 2022\C#\Моделирование логических вентилей\Моделирование логических вентилей\obj\Debug\Моделирование логических вентилей.exe.config
